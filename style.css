@@ -1,0 +1,56 @@
+/* Basic reset */
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --accent:#ff5722;
+  --bg:#f7f7f7;
+  --dark:#222;
+  --container:1100px;
+}
+
+/* layout helpers */
+.container{max-width:var(--container);margin:0 auto;padding:20px}
+
+/* Header */
+.site-header{background:#fff;border-bottom:1px solid #e6e6e6;position:sticky;top:0;z-index:10}
+.header-inner{display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:1.3rem;color:var(--dark)}
+#menu-btn{display:none;background:transparent;border:0;font-size:1.4rem;cursor:pointer}
+
+/* nav */
+.main-nav a{margin-left:18px;text-decoration:none;color:var(--dark);font-weight:500}
+.main-nav{display:flex;align-items:center}
+
+/* Hero */
+.hero{text-align:center;padding:60px 20px;background:var(--bg)}
+.hero h2 span{color:var(--accent)}
+.btn{display:inline-block;margin-top:16px;padding:10px 18px;background:var(--accent);color:#fff;text-decoration:none;border-radius:6px}
+
+/* Skills */
+.skills{text-align:center;padding:40px 20px}
+.skill-grid{display:flex;gap:20px;justify-content:center;margin-top:18px}
+.skill{background:var(--accent);color:white;padding:14px 20px;border-radius:8px;min-width:90px}
+
+/* Projects */
+.projects{padding:40px 20px}
+.projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.project img{width:100%;border-radius:6px;display:block}
+
+/* Contact & footer */
+.contact{text-align:center;padding:40px 20px;background:#fff}
+.site-footer{padding:16px;text-align:center;background:#222;color:#fff}
+
+/* ----- RESPONSIVE: tablets and small screens ----- */
+@media (max-width:900px){
+  .projects-grid{grid-template-columns:repeat(2,1fr)}
+  .skill-grid{flex-wrap:wrap}
+}
+
+@media (max-width:680px){
+  #menu-btn{display:block}
+  .main-nav{position:absolute;right:20px;top:68px;background:white;flex-direction:column;gap:8px;padding:12px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,0.08);display:none}
+  .main-nav.open{display:flex}
+  .main-nav a{margin:0}
+  .projects-grid{grid-template-columns:1fr}
+  .hero{padding:40px 16px}
+  .logo{font-size:1.1rem}
+}

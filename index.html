@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Responsive Portfolio — Abhinaya</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Abhinaya</h1>
+      <button id="menu-btn" aria-expanded="false" aria-controls="main-nav">☰</button>
+      <nav id="main-nav" class="main-nav">
+        <a href="#">Home</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <h2>Hello — I'm <span>Abhinaya</span></h2>
+      <p>Web Development Intern at CODE CRAFT. I build clean responsive pages.</p>
+      <a class="btn" href="#projects">See Projects</a>
+    </section>
+
+    <section id="skills" class="skills container">
+      <h3>Skills</h3>
+      <div class="skill-grid">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects container">
+      <h3>Projects</h3>
+      <div class="projects-grid">
+        <article class="project">
+          <img src="images/demo.png" alt="Demo screenshot (replace)" />
+          <h4>Responsive Page</h4>
+          <p>Simple portfolio demo for CODECRAFT Task 01.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h3>Contact</h3>
+      <p>Email: abhinayakalimuthu@gmail.com</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2025 Abhinaya</div>
+  </footer>
+
+  <script>
+    // Small script to toggle mobile menu
+    const btn = document.getElementById('menu-btn');
+    const nav = document.getElementById('main-nav');
+    btn.addEventListener('click', () => {
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!expanded));
+      nav.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
